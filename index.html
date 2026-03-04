@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotless Trades - Melbourne's Premier Bathroom Renovation Experts</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        :root {
+            --primary: #07BEE2;
+            --primary-dark: #005880;
+            --primary-light: #07BEE2;
+            --secondary: #1E293B;
+            --accent: #F59E0B;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #1E293B 0%, #0F172A 50%, #1E293B 100%);
+        }
+        
+        .cyan-gradient {
+            background: linear-gradient(135deg, #005880 0%, #07BEE2 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #07BEE2 0%, #005880 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #07BEE2 0%, #005880 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px -5px rgba(7, 190, 226, 1);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid #07BEE2;
+            color: #07BEE2;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-secondary:hover {
+            background: #07BEE2;
+            color: white;
+        }
+        
+        .section-padding {
+            padding: 80px 0;
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+        
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes fadeInUp {
+            from { 
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to { 
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .pulse-btn {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(7, 190, 226, 1); }
+            50% { box-shadow: 0 0 0 15px rgba(13, 148, 136, 0); }
+        }
+        
+        .form-input {
+            transition: all 0.3s ease;
+        }
+        
+        .form-input:focus {
+            border-color: #07BEE2;
+            box-shadow: 0 0 0 3px rgba(0, 88, 128, 1);
+            outline: none;
+        }
+        
+        .trust-badge {
+            background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%);
+        }
+        
+        .testimonial-card {
+            background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+        }
+        
+        @media (max-width: 768px) {
+            .section-padding {
+                padding: 60px 0;
+                            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <div class="flex items-center gap-2">
+                        <img style="width: 15%;height: 25%;" src="https://i.postimg.cc/B6LV63Lw/400dpi-Logo.jpg" alt="SpotlessTrades">
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center gap-7">
+                    <a href="#services" class="text-gray-600 hover:text-cyan-600 transition font-medium">Services</a>
+                    <a href="#process" class="text-gray-600 hover:text-cyan-600 transition font-medium">Process</a>
+                    <a href="#portfolio" class="text-gray-600 hover:text-cyan-600 transition font-medium">Portfolio</a>
+                    <a href="#testimonials" class="text-gray-600 hover:text-cyan-600 transition font-medium">Reviews</a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="#quote" 
+                       class="btn-primary text-white px-6 py-3 rounded-lg font-semibold hidden sm:block whitespace-nowrap">
+                        Get Free Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-screen flex items-center pt-20 relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-cyan-500 rounded-full filter blur-3xl"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 bg-cyan-400 rounded-full filter blur-3xl"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="animate-fade-in-up">
+                    <div class="inline-flex items-center gap-2 bg-cyan-500/20 border border-cyan-500/30 rounded-full px-4 py-2 mb-6">
+                        <span class="w-2 h-2 bg-cyan-400 rounded-full animate-pulse"></span>
+                        <span class="text-cyan-300 text-sm font-medium">Melbourne's #1 Bathroom Renovation Experts</span>
+                    </div>
+                    
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+                        Transform Your Bathroom Into a
+                        <span class="text-cyan-400">Luxury Sanctuary</span>
+                    </h1>
+                    
+                    <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                        Award-winning bathroom renovations in Melbourne. We deliver stunning, functional spaces that increase your home's value and bring your vision to life.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 mb-10">
+                        <a href="#quote" class="btn-primary text-white px-8 py-4 rounded-lg font-semibold text-lg text-center pulse-btn">
+                            <i class="fa-solid fa-calculator mr-2"></i>
+                            Get Free Quote
+                        </a>
+                        <a href="#portfolio" class="btn-secondary bg-white/10 border-white/30 text-white px-8 py-4 rounded-lg font-semibold text-lg text-center hover:bg-white hover:text-gray-900">
+                            <i class="fa-solid fa-images mr-2"></i>
+                            View Our Work
+                        </a>
+                    </div>
+                    
+                    <!-- Trust Indicators -->
+                    <div class="flex flex-wrap items-center gap-6 text-gray-400">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-star text-amber-400"></i>
+                            <span class="font-medium">5.0 Rating</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-award text-cyan-400"></i>
+                            <span class="font-medium">15+ Years Experience</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-home text-cyan-400"></i>
+                            <span class="font-medium">500+ Projects</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hero Image/Form -->
+                <div class="animate-fade-in-up delay-200">
+                    <div class="bg-white rounded-2xl shadow-2xl p-8">
+                        <div class="text-center mb-6">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-2">Get Your Free Quote Today</h3>
+                            <p class="text-gray-600">Complete the form below and receive your detailed quote within 24 hours</p>
+                        </div>
+                        
+                        <form class="space-y-4" onsubmit="event.preventDefault(); alert('Thank you! We will contact you shortly.');">
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-1">First Name *</label>
+                                    <input type="text" required class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg" placeholder="John">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-1">Last Name *</label>
+                                    <input type="text" required class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg" placeholder="Smith">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Email Address *</label>
+                                <input type="email" required class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg" placeholder="john@example.com">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Phone Number *</label>
+                                <input type="tel" required class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg" placeholder="0400 000 000">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Renovation Type</label>
+                                <select class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg">
+                                    <option>Full Bathroom Renovation</option>
+                                    <option>Partial Renovation</option>
+                                    <option>Bathroom Makeover</option>
+                                    <option>En Suite Renovation</option>
+                                    <option>Not Sure Yet</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Estimated Budget</label>
+                                <select class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg">
+                                    <option>$10,000 - $20,000</option>
+                                    <option>$20,000 - $35,000</option>
+                                    <option>$35,000 - $50,000</option>
+                                    <option>$50,000+</option>
+                                    <option>Not Sure</option>
+                                </select>
+                            </div>
+                            
+                            <button type="submit" class="w-full btn-primary text-white py-4 rounded-lg font-bold text-lg">
+                                Get My Free Quote
+                            </button>
+                            
+                            <p class="text-xs text-gray-500 text-center">
+                                <i class="fa-solid fa-lock mr-1"></i>
+                                Your information is secure and will never be shared.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Wave Divider -->
+        <div class="absolute bottom-0 left-0 right-0">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="#F9FAFB"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-cyan-600 font-semibold text-sm uppercase tracking-wider">Our Services</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2">Comprehensive Bathroom Solutions</h2>
+                <p class="text-xl text-gray-600 mt-4 max-w-3xl mx-auto">
+                    From concept to completion, we handle every aspect of your bathroom renovation with precision and care.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="w-16 h-16 cyan-gradient rounded-xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-bath text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Full Bathroom Renovation</h3>
+                    <p class="text-gray-600 mb-4">Complete transformation from demolition to finishing touches. We manage every detail including plumbing, electrical, tiling, and fixtures.</p>
+                    <ul class="space-y-2 mb-4">
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Complete demolition & rebuild</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Custom layout design</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Premium fixtures & fittings</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="w-16 h-16 cyan-gradient rounded-xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-paint-roller text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Bathroom Makeover</h3>
+                    <p class="text-gray-600 mb-4">A cost-effective way to refresh your bathroom without full demolition. Perfect for updating styles and improving functionality.</p>
+                    <ul class="space-y-2 mb-4">
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Tile resurfacing</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Vanity & fixture updates</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Paint & waterproofing</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="w-16 h-16 cyan-gradient rounded-xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-sink text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">En Suite Renovation</h3>
+                    <p class="text-gray-600 mb-4">Create a luxurious private retreat with a custom en suite designed to complement your master bedroom.</p>
+                    <ul class="space-y-2 mb-4">
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Space-efficient design</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Walk-in showers</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Custom storage solutions</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="w-16 h-16 cyan-gradient rounded-xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-tools text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Plumbing & Electrical</h3>
+                    <p class="text-gray-600 mb-4">Licensed professionals handle all plumbing and electrical work to ensure safety and compliance with Australian standards.</p>
+                    <ul class="space-y-2 mb-4">
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Licensed plumbers & electricians</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Complete reconfiguration</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Compliance certified</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="w-16 h-16 cyan-gradient rounded-xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-border-all text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Tiling & Waterproofing</h3>
+                    <p class="text-gray-600 mb-4">Expert tiling services with premium materials and professional waterproofing to prevent leaks and ensure longevity.</p>
+                    <ul class="space-y-2 mb-4">
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Wall & floor tiling</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Professional waterproofing</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Premium tile selection</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="w-16 h-16 cyan-gradient rounded-xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-truck-moving text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Project Management</h3>
+                    <p class="text-gray-600 mb-4">We coordinate all trades, manage timelines, and ensure your project stays on budget from start to finish.</p>
+                    <ul class="space-y-2 mb-4">
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>End-to-end project handling</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Timeline management</span>
+                        </li>
+                        <li class="flex items-center gap-2 text-gray-600">
+                            <i class="fa-solid fa-check text-cyan-500"></i>
+                            <span>Budget transparency</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-cyan-600 font-semibold text-sm uppercase tracking-wider">Our Process</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2">How We Transform Your Bathroom</h2>
+                <p class="text-xl text-gray-600 mt-4 max-w-3xl mx-auto">
+                    Our streamlined 5-step process ensures a stress-free renovation experience with exceptional results.
+                </p>
+            </div>
+            
+            <!-- Process Steps -->
+            <div class="relative">
+                <!-- Connection Line (Desktop) -->
+                <div class="hidden lg:block absolute top-1/2 left-0 right-0 h-1 bg-cyan-100 -translate-y-1/2"></div>
+                
+                <div class="grid lg:grid-cols-5 gap-8">
+                    <!-- Step 1 -->
+                    <div class="relative text-center">
+                        <div class="w-20 h-20 mx-auto mb-6 cyan-gradient rounded-full flex items-center justify-center shadow-lg relative z-10">
+                            <span class="text-white text-2xl font-bold">1</span>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl">
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Book Consultation</h3>
+                            <p class="text-gray-600 text-sm">Schedule a free in-home or virtual consultation to discuss your vision and requirements.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="relative text-center">
+                        <div class="w-20 h-20 mx-auto mb-6 cyan-gradient rounded-full flex items-center justify-center shadow-lg relative z-10">
+                            <span class="text-white text-2xl font-bold">2</span>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl">
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Design & Quote</h3>
+                            <p class="text-gray-600 text-sm">We create a custom design and provide a detailed, transparent quote within 24 hours.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div class="relative text-center">
+                        <div class="w-20 h-20 mx-auto mb-6 cyan-gradient rounded-full flex items-center justify-center shadow-lg relative z-10">
+                            <span class="text-white text-2xl font-bold">3</span>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl">
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Material Selection</h3>
+                            <p class="text-gray-600 text-sm">Choose from our curated selection of premium fixtures, tiles, and finishes.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4 -->
+                    <div class="relative text-center">
+                        <div class="w-20 h-20 mx-auto mb-6 cyan-gradient rounded-full flex items-center justify-center shadow-lg relative z-10">
+                            <span class="text-white text-2xl font-bold">4</span>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl">
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Construction</h3>
+                            <p class="text-gray-600 text-sm">Our expert team completes the renovation with minimal disruption to your home.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 5 -->
+                    <div class="relative text-center">
+                        <div class="w-20 h-20 mx-auto mb-6 cyan-gradient rounded-full flex items-center justify-center shadow-lg relative z-10">
+                            <span class="text-white text-2xl font-bold">5</span>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl">
+                            <h3 class="text-lg font-bold text-gray-900 mb-2">Final Handover</h3>
+                            <p class="text-gray-600 text-sm">We walk you through your new bathroom and ensure everything exceeds your expectations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- CTA -->
+            <div class="text-center mt-12">
+                <a href="#quote" class="btn-primary text-white px-8 py-4 rounded-lg font-semibold text-lg inline-block">
+                    Start Your Journey
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section-padding bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-cyan-600 font-semibold text-sm uppercase tracking-wider">Our Portfolio</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2">Recent Bathroom Transformations</h2>
+                <p class="text-xl text-gray-600 mt-4 max-w-3xl mx-auto">
+                    Explore some of our stunning bathroom renovations across Melbourne.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl mb-4">
+                        <div class="aspect-[4/3] bg-gradient-to-br from-cyan-600 to-cyan-800 flex items-center justify-center">
+                            <img src="https://i.postimg.cc/g0XZ8pLJ/Modern-Coastal-Bathroom.jpg">
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="text-white font-semibold">View Details</span>
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900">Modern Coastal Bathroom</h3>
+                    <p class="text-gray-600">South Yarra, Melbourne</p>
+                    <p class="text-cyan-600 font-medium">$42,000</p>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl mb-4">
+                        <div class="aspect-[4/3] bg-gradient-to-br from-slate-700 to-slate-900 flex items-center justify-center">
+                            <img src="https://i.postimg.cc/sxyQkZnb/Luxury-Spa-Retreat.jpg">
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="text-white font-semibold">View Details</span>
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900">Luxury Spa Retreat</h3>
+                    <p class="text-gray-600">Brighton, Melbourne</p>
+                    <p class="text-cyan-600 font-medium">$65,000</p>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl mb-4">
+                        <div class="aspect-[4/3] bg-gradient-to-br from-amber-600 to-amber-800 flex items-center justify-center">
+                            <img src="https://i.postimg.cc/3r4tYy8v/Contemporary-Master-Bath.jpg">
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="text-white font-semibold">View Details</span>
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900">Contemporary Master Bath</h3>
+                    <p class="text-gray-600">Toorak, Melbourne</p>
+                    <p class="text-cyan-600 font-medium">$55,000</p>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl mb-4">
+                        <div class="aspect-[4/3] bg-gradient-to-br from-rose-600 to-rose-800 flex items-center justify-center">
+                            <img src="https://i.postimg.cc/RhWSb7K4/Minimalist-En-Suite.jpg">
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="text-white font-semibold">View Details</span>
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900">Minimalist En Suite</h3>
+                    <p class="text-gray-600">Armadale, Melbourne</p>
+                    <p class="text-cyan-600 font-medium">$28,000</p>
+                </div>
+                
+                <!-- Project 5 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl mb-4">
+                        <div class="aspect-[4/3] bg-gradient-to-br from-indigo-600 to-indigo-800 flex items-center justify-center">
+                            <img src="https://i.postimg.cc/pVkxK6Nf/Family-Bathroom-Renovation.jpg">
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="text-white font-semibold">View Details</span>
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900">Family Bathroom Renovation</h3>
+                    <p class="text-gray-600">Camberwell, Melbourne</p>
+                    <p class="text-cyan-600 font-medium">$35,000</p>
+                </div>
+                
+                <!-- Project 6 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl mb-4">
+                        <div class="aspect-[4/3] bg-gradient-to-br from-emerald-600 to-emerald-800 flex items-center justify-center">
+                            <img src="https://i.postimg.cc/3xqxmbv6/Art-Deco-Inspired-Design.jpg">
+                        </div>
+                        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <span class="text-white font-semibold">View Details</span>
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900">Art Deco Inspired Design</h3>
+                    <p class="text-gray-600">Hawthorn, Melbourne</p>
+                    <p class="text-cyan-600 font-medium">$48,000</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="btn-secondary px-8 py-4 rounded-lg font-semibold text-lg">
+                    View Full Portfolio
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="text-cyan-600 font-semibold text-sm uppercase tracking-wider">Why Choose Spotless Trades</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2 mb-6">Melbourne's Most Trusted Bathroom Renovation Experts</h2>
+                    <p class="text-lg text-gray-600 mb-8">
+                        With over 15 years of experience and hundreds of successful projects, we've earned our reputation as one of Melbourne's most reliable bathroom renovation companies.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 cyan-gradient rounded-lg flex items-center justify-center">
+                                <i class="fa-solid fa-award text-white text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900 mb-1">Award-Winning Service</h3>
+                                <p class="text-gray-600">Recognised by industry leaders for excellence in bathroom design and construction.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 cyan-gradient rounded-lg flex items-center justify-center">
+                                <i class="fa-solid fa-user-check text-white text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900 mb-1">Licensed & Insured</h3>
+                                <p class="text-gray-600">Fully licensed plumbers, electricians, and tilers with comprehensive insurance coverage.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 cyan-gradient rounded-lg flex items-center justify-center">
+                                <i class="fa-solid fa-clock text-white text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900 mb-1">On-Time Completion</h3>
+                                <p class="text-gray-600">We stick to our timelines and keep you informed every step of the way.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 cyan-gradient rounded-lg flex items-center justify-center">
+                                <i class="fa-solid fa-shield-alt text-white text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-gray-900 mb-1">10-Year Workmanship Warranty</h3>
+                                <p class="text-gray-600">We stand behind our work with industry-leading warranties for your peace of mind.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="trust-badge rounded-2xl p-6 text-center">
+                        <div class="text-4xl font-bold text-amber-600">500+</div>
+                        <div class="text-gray-700 font-medium">Projects Completed</div>
+                    </div>
+                    <div class="bg-cyan-50 rounded-2xl p-6 text-center">
+                        <div class="text-4xl font-bold text-cyan-600">15+</div>
+                        <div class="text-gray-700 font-medium">Years Experience</div>
+                    </div>
+                    <div class="bg-cyan-50 rounded-2xl p-6 text-center">
+                        <div class="text-4xl font-bold text-cyan-600">100%</div>
+                        <div class="text-gray-700 font-medium">Client Satisfaction</div>
+                    </div>
+                    <div class="trust-badge rounded-2xl p-6 text-center">
+                        <div class="text-4xl font-bold text-amber-600">5.0</div>
+                        <div class="text-gray-700 font-medium">Star Rating</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section-padding bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-cyan-400 font-semibold text-sm uppercase tracking-wider">Testimonials</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2">What Our Clients Say</h2>
+                <p class="text-xl text-gray-400 mt-4 max-w-3xl mx-auto">
+                    Don't just take our word for it. Here's what Melbourne homeowners say about their experience with Spotless Trades.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card rounded-2xl p-8 text-gray-900">
+                    <div class="flex gap-1 mb-4">
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"Absolutely thrilled with our new bathroom! The team was professional, punctual, and the attention to detail was incredible. Our outdated bathroom is now a stunning modern sanctuary."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-cyan-100 rounded-full flex items-center justify-center">
+                            <span class="text-cyan-600 font-bold">SM</span>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-900">Sarah Mitchell</div>
+                            <div class="text-sm text-gray-500">South Yarra</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card rounded-2xl p-8 text-gray-900">
+                    <div class="flex gap-1 mb-4">
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"From the initial consultation to the final handover, everything was seamless. They understood our vision perfectly and delivered beyond our expectations. Highly recommend!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-cyan-100 rounded-full flex items-center justify-center">
+                            <span class="text-cyan-600 font-bold">JC</span>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-900">James Chen</div>
+                            <div class="text-sm text-gray-500">Toorak</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card rounded-2xl p-8 text-gray-900">
+                    <div class="flex gap-1 mb-4">
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">"We interviewed several companies before choosing Spotless Trades, and we're so glad we did. The quality of work is outstanding, and they completed on time and on budget."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-cyan-100 rounded-full flex items-center justify-center">
+                            <span class="text-cyan-600 font-bold">LW</span>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-900">Linda Williams</div>
+                            <div class="text-sm text-gray-500">Brighton</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Google Reviews Badge -->
+            <div class="text-center mt-12">
+                <div class="inline-flex items-center gap-3 bg-white/10 rounded-full px-6 py-3">
+                    <i class="fa-brands fa-google text-2xl text-white"></i>
+                    <span class="font-semibold">Google Reviews</span>
+                    <span class="text-cyan-400 font-bold">5.0</span>
+                    <div class="flex gap-1">
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="quote" class="section-padding bg-gradient-to-br from-cyan-600 to-cyan-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Transform Your Bathroom?</h2>
+            <p class="text-xl text-cyan-100 mb-8">
+                Get your free, no-obligation quote today. Our team will get back to you within 24 hours.
+            </p>
+            
+            <div class="bg-white rounded-2xl shadow-2xl p-8">
+                <form class="space-y-4" onsubmit="event.preventDefault(); alert('Thank you! We will contact you shortly.');">
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">First Name *</label>
+                            <input type="text" required class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg" placeholder="John">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Last Name *</label>
+                            <input type="text" required class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg" placeholder="Smith">
+                        </div>
+                    </div>
+                    
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Email Address *</label>
+                            <input type="email" required class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg" placeholder="john@example.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Phone Number *</label>
+                            <input type="tel" required class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg" placeholder="0400 000 000">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Your Postcode</label>
+                        <input type="text" class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg" placeholder="3000">
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Tell Us About Your Project</label>
+                        <textarea class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg" rows="3" placeholder="Describe your bathroom renovation needs..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="w-full btn-primary text-white py-4 rounded-lg font-bold text-lg">
+                        <i class="fa-solid fa-paper-plane mr-2"></i>
+                        Submit Enquiry
+                    </button>
+                    
+                    <p class="text-xs text-gray-500 text-center">
+                        <i class="fa-solid fa-lock mr-1"></i>
+                        Your information is secure and will never be shared.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="flex items-center gap-2">
+                            <img style="width: 15%;height: 25%;" src="https://i.postimg.cc/B6LV63Lw/400dpi-Logo.jpg" alt="SpotlessTrades">
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-4 max-w-md">
+                        Melbourne's premier bathroom renovation specialists. We transform outdated bathrooms into stunning, functional spaces that add value to your home.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-cyan-600 transition">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-cyan-600 transition">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-cyan-600 transition">
+                            <i class="fa-brands fa-google"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="text-gray-400 hover:text-cyan-400 transition">Our Services</a></li>
+                        <li><a href="#process" class="text-gray-400 hover:text-cyan-400 transition">Our Process</a></li>
+                        <li><a href="#portfolio" class="text-gray-400 hover:text-cyan-400 transition">Portfolio</a></li>
+                        <li><a href="#testimonials" class="text-gray-400 hover:text-cyan-400 transition">Testimonials</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-cyan-400 transition">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Contact Us</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-phone text-cyan-400 mt-1"></i>
+                            <span class="text-gray-400">1300 000 000</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-envelope text-cyan-400 mt-1"></i>
+                            <span class="text-gray-400">info@spotlesstrades.com.au</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-map-marker-alt text-cyan-400 mt-1"></i>
+                            <span class="text-gray-400">Melbourne, Victoria, Australia</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-clock text-cyan-400 mt-1"></i>
+                            <span class="text-gray-400">Mon - Sat: 8:00 AM - 6:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Certifications -->
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-wrap justify-center gap-6 mb-8">
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-solid fa-certificate text-2xl text-cyan-400"></i>
+                        <span>Licensed & Insured</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-solid fa-shield-alt text-2xl text-cyan-400"></i>
+                        <span>10-Year Warranty</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-solid fa-check-circle text-2xl text-cyan-400"></i>
+                        <span>QBCC Certified</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <i class="fa-solid fa-leaf text-2xl text-cyan-400"></i>
+                        <span>Environmentally Friendly</span>
+                    </div>
+                </div>
+                <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-white/40 text-sm">
+                    &copy; 2026 Spotless Trades. All rights reserved.
+                </p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-cyan-400">Privacy Policy</a>
+                        <a href="#" class="hover:text-cyan-400">Terms of Service</a>
+                        <a href="#" class="hover:text-cyan-400">Sitemap</a>
+                </div>
+            </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Floating CTA -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 p-4 lg:hidden z-40">
+        <a href="#quote" class="btn-primary text-white w-full py-3 rounded-lg font-bold text-center block">
+            <i class="fa-solid fa-calculator mr-2"></i>
+            Get Free Quote
+        </a>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-24 right-6 w-12 h-12 cyan-gradient text-white rounded-full shadow-lg flex items-center justify-center hover:scale-110 transition z-40 hidden" id="scrollTopBtn">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Scroll to top button visibility
+        window.addEventListener('scroll', function() {
+            const scrollTopBtn = document.getElementById('scrollTopBtn');
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.remove('hidden');
+            } else {
+                scrollTopBtn.classList.add('hidden');
+            }
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.pageYOffset > 50) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
